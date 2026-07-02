@@ -119,6 +119,7 @@ nav.links a.active{color:var(--terracotta);}
 
 @media (max-width:860px){
   nav.links{display:none;}
+  .icon-links{display:none;}
   .menu-toggle{display:block;}
 }
 @media (min-width:861px){
@@ -232,8 +233,10 @@ h2.section-h{
 /* ---------- CATEGORIES ---------- */
 .categories{padding:70px 0 90px; background:var(--sand-2);}
 .cat-grid{display:grid; grid-template-columns:repeat(3, 1fr); gap:18px; margin-top:40px;}
+.cat-grid-4{grid-template-columns:repeat(4, 1fr);}
 @media (max-width:860px){ .cat-grid{grid-template-columns:repeat(2, 1fr);} }
-@media (max-width:520px){ .cat-grid{grid-template-columns:1fr;} }
+@media (max-width:900px){ .cat-grid-4{grid-template-columns:repeat(2, 1fr);} }
+@media (max-width:520px){ .cat-grid{grid-template-columns:1fr;} .cat-grid-4{grid-template-columns:1fr;} }
 .cat-card{
   background:var(--white); border-radius:16px; padding:28px 24px;
   border:1px solid rgba(36,49,42,0.1); display:block;
@@ -416,6 +419,21 @@ footer{background:var(--ink); color:var(--sand); padding:80px 0 32px;}
   .lightbox-close{top:-48px; right:0;}
   .lightbox-prev{left:4px;}
   .lightbox-next{right:4px;}
+}
+
+/* ---------- MOBILE SPACING PASS ---------- */
+@media (max-width:640px){
+  .boutique{padding:56px 0 44px;}
+  .categories{padding:48px 0 56px;}
+  .gallery{padding:56px 0;}
+  .testimonial{padding:72px 0;}
+  .cta-band{padding:60px 0;}
+  .contact-section{padding:56px 0;}
+  .browse-intro{padding:56px 0 10px;}
+  footer{padding:56px 0 24px;}
+  .wrap{padding:0 20px;}
+  .quote-mark{font-size:3.6rem;}
+  .press-note{margin-top:36px; padding-top:22px;}
 }
 
 /* ---------- SCROLL REVEAL SYSTEM ---------- */
